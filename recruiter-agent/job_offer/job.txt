@@ -1,0 +1,16 @@
+Développeur Python Senior — Backend & IA
+
+Nous recherchons un développeur Python senior avec :
+- 5 ans d'expérience minimum en Python
+- Maîtrise des frameworks FastAPI ou Django
+- Expérience avec les LLMs et les APIs d'IA (OpenAI, LangChain, etc.)
+- Connaissance des bases de données SQL et NoSQL
+- Expérience avec Docker et les pipelines CI/CD
+- Capacité à travailler en équipe Agile
+
+Bonus :
+- Contributions open source
+- Expérience cloud (AWS, GCP, Azure)
+
+Lieu : Paris (hybride)
+Type : CDI
